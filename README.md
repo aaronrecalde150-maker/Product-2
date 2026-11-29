@@ -1,4 +1,3 @@
----
 
 ## 1. About the Partner
 
