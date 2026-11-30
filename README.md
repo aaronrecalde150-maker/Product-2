@@ -69,7 +69,7 @@ This approach aligns with my partner's needs because he does not want to replace
 | --- | --- | --- |
 | Analyze photos for sharpness and exposure, and save the results in a `report.csv` | Helps identify blurry, too-dark, and too-bright photos without manually reviewing every image, in a file he can open in Excel | **MVP** |
 | Group similar and near-duplicate photos together | Makes it easier to compare similar shots and choose the best one | **MVP** |
-| Track selected photos against the client's package limit | Helps the photographer keep track of how many photos have been selected for each client and how many more are needed | **MVP** |
+| Track photo selections against a customizable editing target. | Helps the photographer keep track of how many photos he has selected for editing and how many more he wants to prepare | **MVP** |
 | Generate a shortlist folder with the recommended photos copied in | Gives him an organized folder of selected photos to start editing from | Later |
 | Detect closed eyes and facial expressions | Helps identify photos that may look technically good but aren't suitable selections | Later |
 | Simple drag-and-drop interface | Makes the application easier to use without relying on the command line | Later |
