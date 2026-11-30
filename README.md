@@ -17,3 +17,24 @@ He is a photographer who provides photography services to clients. His customers
 - **What they've tried / wish existed:** He currently use Lightroom's rating and labeling features to organize and select his photographs. However, he still has to manually review pictures, compare similar shots, and count his selections. He wishes there was a tool specifically designed to help photographers automatically identify blurry or potentially unusable photographs, detect duplicates and nearly identical pictures, and group similar shots together for easier comparison. He would also like the tool to track the number of selected photos based on each client's package and organize the final selections so they can easily be transferred into Lightroom for editing.
 - **Best quote:** "I take so many RAW photos for clients that when it's time to edit the final ones, it gets difficult organizing pictures and keeping track of how many I need based on the package they selected."
 
+## 3. Workflow Map (today)
+
+```mermaid
+flowchart TD
+  A["Photoshoot: Capture<br/>hundreds of RAW photos"] --> B["Transfer photos from<br/>SD card to computer"]
+  B --> C["Lightroom: Import<br/>RAW photos"]
+  C --> D["Review photos individually 🔴"]
+  D --> E["Identify blurry, poorly exposed<br/>and similar photos ❌"]
+  E --> F["Use ratings, flags and<br/>labels to mark selections 🔁"]
+  F --> G["Narrow down photos<br/>for editing 🔴"]
+  G --> H["Manually count selected photos<br/>to meet package requirements 🔁❌"]
+  H --> I["Edit more photos<br/>than the package includes"]
+  I --> J["Apply watermarks<br/>to edited photos 🔁"]
+  J --> K["Upload previews to<br/>online client gallery"]
+  K --> L["Client reviews and selects photos<br/>included in their package"]
+  L --> M["Final client selections<br/>are confirmed"]
+```
+
+
+
+---
