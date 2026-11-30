@@ -46,3 +46,12 @@ When my partner finishes a client photoshoot and begins reviewing hundreds of RA
 They’ll know this is solved when: he can review and organize all RAW photos more efficiently, easily identify the best photographs, keep track of his selections, and know exactly how many photos he’s selected for each client's package without manually counting them.
 
 ---
+## **5. Existing vs Desired Solutions**
+
+| Area                | Today (existing)                                                    | Desired                                                                        | Gap                                                             |
+| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Photo reviewing     | Manually review hundreds of RAW photos in Lightroom.                | Quickly identify potentially blurry, unusable, or duplicate photos.            | Reviewing photos individually takes too much time.              |
+| Photo organization  | Use Lightroom ratings, flags, and labels to organize selections.    | Have similar photographs grouped together and organized for easier comparison. | Organizing and comparing photos requires manual effort.         |
+| Photo selection     | Manually narrow down hundreds of photos to find the best ones.      | Easily compare similar shots and select the strongest photographs.             | Choosing the best pictures can be time-consuming.               |
+| Selection tracking  | Manually count selected photos to meet client package requirements. | Automatically keep track of selections and show how many more are needed.      | Manual counting takes additional time and can lead to mistakes. |
+| Editing preparation | Manually organize selected photos before editing.                   | Have selected photographs organized and ready to transfer into Lightroom.      | Extra steps slow down the transition into editing.              |
