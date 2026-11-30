@@ -120,7 +120,7 @@ flowchart LR
   L3 --> A1
   A1 --> A2["Compare selected photos<br/>to package limit"]
   A2 --> A3["Show: X of N selected,<br/>M more needed"]
-​```
+```
 
 **How it works:**
 1. The tool reads every photo in a folder and shrinks each to the same size, so they're judged fairly.
