@@ -92,4 +92,43 @@ This approach aligns with my partner's needs because he does not want to replace
 - Replacing the existing client gallery.
 
 ---
+## 7. Tech Stack & Architecture
 
+### Surface
+- **Surface:** Desktop tool that runs locally on his MacBook. The MVP is run from a simple command-line script, with a windowed Mac app as the planned next step.
+- **Why:** His RAW photos are stored on his computer and he already edits in Lightroom there. Client photos are private, so the tool analyzes them on his machine and nothing is uploaded to the cloud. It works alongside Lightroom rather than replacing it.
+
+### Stack
+| Piece | Choice | Why |
+|---|---|---|
+| Front end / interface | Command-line script (MVP); native Mac window (later) | Fastest to build and test; a window is easier for a non-programmer but takes longer |
+| Back end / logic | Python | Strong image libraries and short, readable code |
+| Image analysis | OpenCV + NumPy | Measures sharpness and exposure, and creates fingerprints to find similar photos |
+| Data | report.csv | Opens in Excel or Numbers, no database needed |
+| Outside services / APIs | None | Keeps client photos private and costs nothing |
+| Hosting / where it runs | His MacBook | Photos stay local, no accounts or fees |
+
+### Architecture
+Trigger → logic → action.
+
+​```mermaid
+flowchart LR
+  T["Trigger: photographer runs the tool<br/>on a shoot folder + package size"] --> L1["Read each photo<br/>and shrink it"]
+  L1 --> L2["Score sharpness<br/>and exposure"]
+  L1 --> L3["Group similar<br/>photos"]
+  L2 --> A1[("report.csv")]
+  L3 --> A1
+  A1 --> A2["Compare selected photos<br/>to package limit"]
+  A2 --> A3["Show: X of N selected,<br/>M more needed"]
+​```
+
+**How it works:**
+1. The tool reads every photo in a folder and shrinks each to the same size, so they're judged fairly.
+2. It scores each photo for sharpness (blurry photos have soft edges) and exposure (the share of almost-black and almost-white pixels).
+3. It groups photos that look nearly the same, so he can compare similar shots together.
+4. It writes the results to report.csv.
+5. Given the client's package size, it counts the selected photos and shows how many more are needed.
+
+**Safety:** the tool only reads photos. It never moves, renames, edits or deletes the originals.
+
+--
