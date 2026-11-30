@@ -130,7 +130,7 @@ flowchart LR
 
 **Safety:** the tool only reads photos. It never moves, renames, edits or deletes the originals.
 
---
+---
 ## 8. Solution Brief (for your partner)
 
 **The problem we heard:** "I take so many RAW photos for clients that when it's time to edit the final ones, it gets difficult organizing pictures and keeping track of how many I need based on the package they selected." After a shoot, going through hundreds of photos, comparing similar shots, spotting blurry ones and counting your selections is slow and repetitive.
