@@ -63,3 +63,33 @@ My partner would like to continue using Lightroom, as it already provides the ed
 This approach aligns with my partner's needs because he does not want to replace his existing editing process. Instead, his goal is to make it faster, easier, and more organized.
 
 ---
+## 6. Features & Benefits
+
+| Feature (what it does) | Benefit for the partner | MVP or Later? |
+| --- | --- | --- |
+| Analyze photos for sharpness and exposure, and save the results in a `report.csv` | Helps identify blurry, too-dark, and too-bright photos without manually reviewing every image, in a file he can open in Excel | **MVP** |
+| Group similar and near-duplicate photos together | Makes it easier to compare similar shots and choose the best one | **MVP** |
+| Track selected photos against the client's package limit | Helps the photographer keep track of how many photos have been selected for each client and how many more are needed | **MVP** |
+| Generate a shortlist folder with the recommended photos copied in | Gives him an organized folder of selected photos to start editing from | Later |
+| Detect closed eyes and facial expressions | Helps identify photos that may look technically good but aren't suitable selections | Later |
+| Simple drag-and-drop interface | Makes the application easier to use without relying on the command line | Later |
+
+
+**MVP (2–3 features):**
+- Sharpness and exposure analysis with a `report.csv`.
+- Similar and duplicate photo grouping.
+- Package selection tracking.
+
+**Later:**
+- Shortlist folder.
+- Closed-eye and facial expression detection.
+- Drag-and-drop interface.
+
+**Not doing:**
+- Editing photos.
+- Automatically moving, renaming, or deleting original photos.
+- Uploading client photos to the cloud.
+- Replacing the existing client gallery.
+
+---
+
