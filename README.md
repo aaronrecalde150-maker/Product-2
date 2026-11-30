@@ -43,5 +43,6 @@ flowchart TD
 
 When my partner finishes a client photoshoot and begins reviewing hundreds of RAW photos, he struggles to organize the pictures, identify the best shots, keep track of selections, and count how many photos he needs to edit. This costs additional time, productivity, and effort because he has to review and compare photographs individually. This happens because he takes a large number of similar photographs and has to manually identify which ones are worth keeping and editing. Right now he uses Lightroom's ratings, flags, and labels to organize his pictures and manually count his selections, but this process is still time-consuming and makes it difficult to keep track of everything efficiently.
 
-They’ll know this is solved when: he can review and organize my RAW photos more efficiently, easily identify the best photographs, keep track of his selections, and know exactly how many photos he’s selected for each client's package without manually counting them.
+They’ll know this is solved when: he can review and organize all RAW photos more efficiently, easily identify the best photographs, keep track of his selections, and know exactly how many photos he’s selected for each client's package without manually counting them.
+
 ---
