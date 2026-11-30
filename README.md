@@ -112,14 +112,14 @@ This approach aligns with my partner's needs because he does not want to replace
 Trigger → logic → action.
 
 ​```mermaid
+mermaid
+
+```mermaid
 flowchart LR
-  T["Trigger: photographer runs the tool<br/>on a shoot folder + package size"] --> L1["Read each photo<br/>and shrink it"]
-  L1 --> L2["Score sharpness<br/>and exposure"]
-  L1 --> L3["Group similar<br/>photos"]
-  L2 --> A1[("report.csv")]
-  L3 --> A1
-  A1 --> A2["Compare selected photos<br/>to package limit"]
-  A2 --> A3["Show: X of N selected,<br/>M more needed"]```
+  T["Trigger: photographer runs tool"] --> L["Logic: read photos, resize images, score sharpness and exposure, group similar photos"]
+  L --> D[("Data: report.csv")]
+  L --> A["Action: compare selections to package limit and show how many more photos are needed"]
+```
 
 **How it works:**
 1. The tool reads every photo in a folder and shrinks each to the same size, so they're judged fairly.
