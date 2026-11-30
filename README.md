@@ -84,8 +84,7 @@ This approach aligns with my partner's needs because he does not want to replace
 - Shortlist folder.
 - Closed-eye and facial expression detection.
 - Drag-and-drop interface.
-- Read RAW files directly (your MVP works on JPEG copies)
-
+- Read RAW files directly (the first version works on JPEG copies).
 
 **Not doing:**
 - Editing photos.
@@ -132,3 +131,29 @@ flowchart LR
 **Safety:** the tool only reads photos. It never moves, renames, edits or deletes the originals.
 
 --
+## 8. Solution Brief (for your partner)
+
+**The problem we heard:** "I take so many RAW photos for clients that when it's time to edit the final ones, it gets difficult organizing pictures and keeping track of how many I need based on the package they selected." After a shoot, going through hundreds of photos, comparing similar shots, spotting blurry ones and counting your selections is slow and repetitive.
+
+**What we're building:** A small tool that runs on your MacBook and helps you sort through a shoot before you start editing in Lightroom. You point it at a folder of photos. It checks each one for sharpness and exposure, groups photos that look almost the same, and gives you a report you can open in Excel or Numbers. In this first version it works on JPEG copies of your photos. Support for RAW files is planned.
+
+**How it will help:**
+- **Save time:** the tool does the first pass of finding blurry and badly exposed photos, so you don't have to check every one by eye.
+- **Easier comparing:** similar shots are grouped together, so you can pick the best of each group faster.
+- **Fewer counting mistakes:** you give the tool a target number, such as the client's package size, and it counts your selected photos and tells you how many more you need.
+
+**What you'll need to do:**
+1. Open Terminal and run the tool with a short command, giving it the shoot folder and your target number of photos.
+2. Look through the report and the grouped photos.
+3. Copy the photos you choose into a folder called "selected." Run the tool again, and it tells you "X of N selected, M more needed."
+
+**What it won't do (yet):**
+- Read RAW files directly.
+- Edit or enhance photos.
+- Decide for you which photos are the best. You make the final choice.
+- Detect closed eyes or facial expressions.
+- Send selected photos into Lightroom for you.
+- Replace Lightroom or your existing client gallery.
+- Move, rename or delete your original photos. It only reads them.
+- Upload your photos to the internet or the cloud.
+- Provide a window with buttons in the first version. It runs from Terminal for now.
