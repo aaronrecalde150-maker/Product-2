@@ -17,6 +17,7 @@ He is a photographer who provides photography services to clients. His customers
 - **What they've tried / wish existed:** He currently use Lightroom's rating and labeling features to organize and select his photographs. However, he still has to manually review pictures, compare similar shots, and count his selections. He wishes there was a tool specifically designed to help photographers automatically identify blurry or potentially unusable photographs, detect duplicates and nearly identical pictures, and group similar shots together for easier comparison. He would also like the tool to track the number of selected photos based on each client's package and organize the final selections so they can easily be transferred into Lightroom for editing.
 - **Best quote:** "I take so many RAW photos for clients that when it's time to edit the final ones, it gets difficult organizing pictures and keeping track of how many I need based on the package they selected."
 
+---
 ## 3. Workflow Map (today)
 
 ```mermaid
@@ -37,4 +38,10 @@ flowchart TD
 
 
 
+---
+## 4. Problem Statement
+
+When my partner finishes a client photoshoot and begins reviewing hundreds of RAW photos, he struggles to organize the pictures, identify the best shots, keep track of selections, and count how many photos he needs to edit. This costs additional time, productivity, and effort because he has to review and compare photographs individually. This happens because he takes a large number of similar photographs and has to manually identify which ones are worth keeping and editing. Right now he uses Lightroom's ratings, flags, and labels to organize his pictures and manually count his selections, but this process is still time-consuming and makes it difficult to keep track of everything efficiently.
+
+They’ll know this is solved when: he can review and organize my RAW photos more efficiently, easily identify the best photographs, keep track of his selections, and know exactly how many photos he’s selected for each client's package without manually counting them.
 ---
