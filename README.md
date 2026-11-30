@@ -55,3 +55,11 @@ They’ll know this is solved when: he can review and organize all RAW photos mo
 | Photo selection     | Manually narrow down hundreds of photos to find the best ones.      | Easily compare similar shots and select the strongest photographs.             | Choosing the best pictures can be time-consuming.               |
 | Selection tracking  | Manually count selected photos to meet client package requirements. | Automatically keep track of selections and show how many more are needed.      | Manual counting takes additional time and can lead to mistakes. |
 | Editing preparation | Manually organize selected photos before editing.                   | Have selected photographs organized and ready to transfer into Lightroom.      | Extra steps slow down the transition into editing.              |
+
+### **Solution type** A combination of using existing tools more effectively, implementing automation, and developing a custom application.
+
+My partner would like to continue using Lightroom, as it already provides the editing and photo organization features he needs. However, he would like to improve the workflow before editing by reducing repetitive tasks such as reviewing hundreds of photos, identifying duplicates, comparing similar shots, and manually counting selections. A custom application could work alongside Lightroom to help organize photographs, identify potentially unusable images, group similar shots, and track selections based on each client's package.
+
+This approach aligns with my partner's needs because he does not want to replace his existing editing process. Instead, his goal is to make it faster, easier, and more organized.
+
+---
