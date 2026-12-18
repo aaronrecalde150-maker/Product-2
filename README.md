@@ -1,4 +1,11 @@
+# [PhotoSort]
 
+>Flags blurry and badly exposed photos, groups similar shots, and tracks selections, so a photographer can narrow down a shoot in less time.
+
+**Partner:** Bronx Photographer · **Partner's role:** owner
+**Team:** Aaron Recalde · **Course:** CMP 464/343 Product 2 · **Last updated:** December 18, 2026
+**Live demo:** see Demo section
+---
 ## 1. About the Partner
 
 
