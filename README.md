@@ -20,6 +20,8 @@ He is a photographer who provides photography services to clients. His customers
 ---
 ## 3. Workflow Map (today)
 
+🔴 slow · 🔁 repetitive · ❌ error-prone · 🕳️ falls through the cracks.
+
 ```mermaid
 flowchart TD
   A["Photoshoot: Capture<br/>hundreds of RAW photos"] --> B["Transfer photos from<br/>SD card to computer"]
@@ -75,7 +77,7 @@ This approach aligns with my partner's needs because he does not want to replace
 | Simple drag-and-drop interface | Makes the application easier to use without relying on the command line | Later |
 
 
-**MVP (2–3 features):**
+**MVP (3 features):**
 - Sharpness and exposure analysis with a `report.csv`.
 - Similar and duplicate photo grouping.
 - Package selection tracking.
