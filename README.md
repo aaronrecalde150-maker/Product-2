@@ -157,3 +157,9 @@ flowchart LR
 - Move, rename or delete your original photos. It only reads them.
 - Upload your photos to the internet or the cloud.
 - Provide a window with buttons in the first version. It runs from Terminal for now.
+
+---
+## 9. Demo
+
+https://github.com/user-attachments/assets/f8eb1080-1845-4423-8477-9dc959cadd0c
+
