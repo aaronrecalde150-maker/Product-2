@@ -112,7 +112,6 @@ This approach aligns with my partner's needs because he does not want to replace
 ### Architecture
 Trigger → logic → action.
 
-​
 
 ```mermaid
 flowchart LR
@@ -163,3 +162,39 @@ flowchart LR
 
 https://github.com/user-attachments/assets/f8eb1080-1845-4423-8477-9dc959cadd0c
 
+Demo run on generated test photos (no client photos): the tool analyzes 11 photos, writes the report, and counts selections against a target of 5.
+
+---
+## 10. Partner Feedback
+
+**Date and format:** December 4, 2026, in person.
+
+- "It seems useful in the long run, it can only work on JPEG and PNG files but if it was expanded to support RAW photo formats, it'll be more useful for organization directly after a photoshoot."
+- "The csv report is helpful because it provides a good detail of sharpness, photos that look similar share the same group, and a suggestion of how to go about it. The Suggestion is my favorite part about it because it gives me an idea of what to check first, not knowing where to start can be overwhelming, so having a recommendation helps me break the process down into smaller steps and makes reviewing hundreds of photos feel more manageable. It gives me a starting point instead of having to figure everything out on my own."
+
+**What worked:** 
+- The CSV report made it easier to understand the results of the photo analysis.
+- Sharpness scores helped identify potentially blurry photographs.
+- Similar photographs were placed in the same group, making comparisons easier.
+- The suggestions were particularly helpful because they provided a starting point and helped understand what to review first.
+
+**What didn't / was confusing:**
+- The tool currently only supports JPEG and PNG files, not RAW photographs, which limits its usefulness for his actual photography workflow.
+
+
+**What they'd want next:**
+- RAW photo support
+
+
+---
+## 11. What We Learned
+
+**Terminal and tools.** I got much more comfortable with Terminal. I set up a Python virtual environment, installed libraries with `pip`, ran a script with options, and used Git and GitHub to commit my work and push it to a repo.
+
+**Python.** I learned more about Python by using it for a real project. I learned how to organize code into separate files and functions, work with libraries for processing images and numbers, read and write files, and run a program from the command line with options. I also learned how to test my code with sample data and fix errors when something didn't work.
+
+**A photographer's workflow.** I didn't know how much work happens before editing begins: reviewing hundreds of RAW photos, comparing near-identical shots, marking selections, and counting them against each client's package. Talking with my partner showed me that the real problem is repetitive organizing, and that he wants to keep using Lightroom rather than replace it.
+
+**Working with AI.** I used AI to plan the project, understand the image analysis, and debug problems. It wasn't always right on the first try. For example, my first Mermaid diagram didn't render because of hidden characters in the pasted text, and I had to fix the formatting myself.
+
+**What I'd do differently.** I'd test on real photos from my partner earlier. His feedback, that the tool needs RAW support to be useful in his real workflow, is my next step.
